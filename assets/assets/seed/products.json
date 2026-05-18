@@ -1,0 +1,292 @@
+{
+  "schema": "myfit.products/v1",
+  "comment": "База продуктов с КБЖУ на 100 г. Коэффициенты увара/ужарки в cookingYield (готовый_вес / сырой_вес). Источники: USDA, OFF, ГОСТ.",
+  "products": [
+    {
+      "id": "egg_whole",
+      "name": "Яйцо куриное (целое, сырое)",
+      "kcal100": 143, "p100": 12.6, "f100": 9.5, "c100": 0.7,
+      "category": "белок",
+      "unitOptions": [{ "name": "шт (среднее)", "grams": 55 }]
+    },
+    {
+      "id": "egg_boiled",
+      "name": "Яйцо варёное",
+      "kcal100": 155, "p100": 13, "f100": 11, "c100": 1.1,
+      "category": "белок",
+      "unitOptions": [{ "name": "шт", "grams": 50 }],
+      "from": { "productId": "egg_whole", "yield": 0.9, "method": "варка" }
+    },
+    {
+      "id": "milk_2_5",
+      "name": "Молоко 2.5%",
+      "kcal100": 52, "p100": 2.8, "f100": 2.5, "c100": 4.7,
+      "category": "молочное",
+      "unitOptions": [{ "name": "стакан 200 мл", "grams": 200 }]
+    },
+    {
+      "id": "cottage_cheese_5",
+      "name": "Творог 5%",
+      "kcal100": 121, "p100": 17.2, "f100": 5, "c100": 1.8,
+      "category": "молочное"
+    },
+    {
+      "id": "yogurt_natural",
+      "name": "Йогурт натуральный (без сахара)",
+      "kcal100": 61, "p100": 3.5, "f100": 3.2, "c100": 4.7,
+      "category": "молочное"
+    },
+    {
+      "id": "cheese_hard",
+      "name": "Сыр твёрдый (Гауда/Российский)",
+      "kcal100": 365, "p100": 24, "f100": 30, "c100": 0.5,
+      "category": "молочное"
+    },
+
+    {
+      "id": "chicken_breast_raw",
+      "name": "Куриная грудка (сырая)",
+      "kcal100": 110, "p100": 23, "f100": 1.3, "c100": 0,
+      "category": "мясо"
+    },
+    {
+      "id": "chicken_breast_boiled",
+      "name": "Куриная грудка (варёная)",
+      "kcal100": 137, "p100": 28, "f100": 3, "c100": 0,
+      "category": "мясо",
+      "from": { "productId": "chicken_breast_raw", "yield": 0.7, "method": "варка" }
+    },
+    {
+      "id": "beef_raw",
+      "name": "Говядина (сырая, нежирная)",
+      "kcal100": 187, "p100": 21, "f100": 11, "c100": 0,
+      "category": "мясо"
+    },
+    {
+      "id": "beef_stewed",
+      "name": "Говядина (тушёная)",
+      "kcal100": 232, "p100": 26, "f100": 14, "c100": 0,
+      "category": "мясо",
+      "from": { "productId": "beef_raw", "yield": 0.65, "method": "тушение" }
+    },
+    {
+      "id": "turkey_breast_raw",
+      "name": "Грудка индейки (сырая)",
+      "kcal100": 104, "p100": 22, "f100": 1, "c100": 0,
+      "category": "мясо"
+    },
+    {
+      "id": "turkey_breast_boiled",
+      "name": "Грудка индейки (варёная)",
+      "kcal100": 130, "p100": 27, "f100": 2, "c100": 0,
+      "category": "мясо",
+      "from": { "productId": "turkey_breast_raw", "yield": 0.75, "method": "варка" }
+    },
+
+    {
+      "id": "salmon_raw",
+      "name": "Лосось (филе сырое)",
+      "kcal100": 208, "p100": 20, "f100": 13, "c100": 0,
+      "category": "рыба"
+    },
+    {
+      "id": "salmon_baked",
+      "name": "Лосось (запечённый)",
+      "kcal100": 232, "p100": 25, "f100": 14, "c100": 0,
+      "category": "рыба",
+      "from": { "productId": "salmon_raw", "yield": 0.85, "method": "запекание" }
+    },
+    {
+      "id": "tuna_canned",
+      "name": "Тунец консервированный в собственном соку",
+      "kcal100": 96, "p100": 22, "f100": 0.7, "c100": 0,
+      "category": "рыба",
+      "unitOptions": [{ "name": "банка 185 г (нетто)", "grams": 185 }]
+    },
+
+    {
+      "id": "buckwheat_dry",
+      "name": "Гречка (сухая)",
+      "kcal100": 343, "p100": 13, "f100": 3.4, "c100": 62,
+      "category": "крупа"
+    },
+    {
+      "id": "buckwheat_boiled",
+      "name": "Гречка варёная",
+      "kcal100": 92, "p100": 3.4, "f100": 1, "c100": 17.5,
+      "category": "крупа",
+      "from": { "productId": "buckwheat_dry", "yield": 2.5, "method": "варка" }
+    },
+    {
+      "id": "rice_dry",
+      "name": "Рис (сухой, длиннозёрный)",
+      "kcal100": 360, "p100": 7, "f100": 1, "c100": 78,
+      "category": "крупа"
+    },
+    {
+      "id": "rice_boiled",
+      "name": "Рис варёный",
+      "kcal100": 116, "p100": 2.7, "f100": 0.3, "c100": 25,
+      "category": "крупа",
+      "from": { "productId": "rice_dry", "yield": 2.8, "method": "варка" }
+    },
+    {
+      "id": "pasta_durum_dry",
+      "name": "Макароны твёрдых сортов (сухие)",
+      "kcal100": 357, "p100": 12, "f100": 1.5, "c100": 71,
+      "category": "крупа"
+    },
+    {
+      "id": "pasta_boiled",
+      "name": "Макароны варёные",
+      "kcal100": 158, "p100": 5.3, "f100": 0.7, "c100": 31,
+      "category": "крупа",
+      "from": { "productId": "pasta_durum_dry", "yield": 2.3, "method": "варка" }
+    },
+    {
+      "id": "oats_dry",
+      "name": "Овсянка (сухая)",
+      "kcal100": 379, "p100": 13, "f100": 7, "c100": 67,
+      "category": "крупа"
+    },
+    {
+      "id": "potato_raw",
+      "name": "Картофель (сырой)",
+      "kcal100": 77, "p100": 2, "f100": 0.1, "c100": 17,
+      "category": "овощ"
+    },
+    {
+      "id": "potato_boiled",
+      "name": "Картофель варёный (в мундире)",
+      "kcal100": 87, "p100": 1.9, "f100": 0.1, "c100": 20,
+      "category": "овощ",
+      "from": { "productId": "potato_raw", "yield": 0.92, "method": "варка" }
+    },
+
+    {
+      "id": "bread_wholegrain",
+      "name": "Хлеб цельнозерновой",
+      "kcal100": 250, "p100": 9, "f100": 3, "c100": 47,
+      "category": "хлеб",
+      "unitOptions": [{ "name": "ломоть ~35 г", "grams": 35 }]
+    },
+    {
+      "id": "flour_wheat",
+      "name": "Мука пшеничная",
+      "kcal100": 364, "p100": 10, "f100": 1, "c100": 76,
+      "category": "крупа"
+    },
+
+    {
+      "id": "broccoli_green_bean_mix",
+      "name": "Брокколи + стручковая фасоль (смесь)",
+      "kcal100": 35, "p100": 2.5, "f100": 0.3, "c100": 5.5,
+      "category": "овощ"
+    },
+    {
+      "id": "cucumber",
+      "name": "Огурец",
+      "kcal100": 14, "p100": 0.8, "f100": 0.1, "c100": 2.8,
+      "category": "овощ"
+    },
+    {
+      "id": "tomato",
+      "name": "Помидор",
+      "kcal100": 20, "p100": 1, "f100": 0.2, "c100": 4,
+      "category": "овощ"
+    },
+    {
+      "id": "bell_pepper",
+      "name": "Перец болгарский",
+      "kcal100": 31, "p100": 1, "f100": 0.3, "c100": 6,
+      "category": "овощ",
+      "unitOptions": [{ "name": "шт средний", "grams": 150 }]
+    },
+    {
+      "id": "spinach_lettuce",
+      "name": "Шпинат / салат",
+      "kcal100": 18, "p100": 2, "f100": 0.4, "c100": 2,
+      "category": "зелень"
+    },
+    {
+      "id": "greens_dill_parsley",
+      "name": "Зелень (укроп/петрушка)",
+      "kcal100": 36, "p100": 3, "f100": 0.5, "c100": 6,
+      "category": "зелень"
+    },
+    {
+      "id": "onion",
+      "name": "Лук репчатый",
+      "kcal100": 41, "p100": 1.1, "f100": 0.1, "c100": 9,
+      "category": "овощ"
+    },
+
+    {
+      "id": "banana",
+      "name": "Банан",
+      "kcal100": 89, "p100": 1.1, "f100": 0.3, "c100": 23,
+      "category": "фрукт",
+      "unitOptions": [
+        { "name": "шт маленький", "grams": 90 },
+        { "name": "шт средний", "grams": 120 }
+      ]
+    },
+    {
+      "id": "berries_mix",
+      "name": "Ягоды (смесь, замороженные)",
+      "kcal100": 50, "p100": 1, "f100": 0.5, "c100": 11,
+      "category": "фрукт"
+    },
+
+    {
+      "id": "olive_oil",
+      "name": "Оливковое масло",
+      "kcal100": 884, "p100": 0, "f100": 100, "c100": 0,
+      "category": "жир",
+      "unitOptions": [
+        { "name": "ч.л.", "grams": 5 },
+        { "name": "ст.л.", "grams": 15 }
+      ]
+    },
+    {
+      "id": "walnuts",
+      "name": "Грецкие орехи",
+      "kcal100": 654, "p100": 15, "f100": 65, "c100": 14,
+      "category": "орехи"
+    },
+    {
+      "id": "almonds",
+      "name": "Миндаль",
+      "kcal100": 579, "p100": 21, "f100": 49, "c100": 22,
+      "category": "орехи"
+    },
+
+    {
+      "id": "tomato_sauce",
+      "name": "Томатный соус (без сахара)",
+      "kcal100": 35, "p100": 1.5, "f100": 0.5, "c100": 7,
+      "category": "соус"
+    },
+    {
+      "id": "lemon",
+      "name": "Лимон",
+      "kcal100": 29, "p100": 1.1, "f100": 0.3, "c100": 9,
+      "category": "фрукт"
+    },
+
+    {
+      "id": "gainer_bombbar",
+      "name": "Гейнер Bombbar (порошок)",
+      "kcal100": 380, "p100": 15, "f100": 4, "c100": 70,
+      "category": "спортпит",
+      "unitOptions": [{ "name": "порция 40 г", "grams": 40 }]
+    },
+    {
+      "id": "protein_whey",
+      "name": "Протеин сывороточный (порошок)",
+      "kcal100": 400, "p100": 75, "f100": 6, "c100": 10,
+      "category": "спортпит",
+      "unitOptions": [{ "name": "порция 30 г", "grams": 30 }]
+    }
+  ]
+}

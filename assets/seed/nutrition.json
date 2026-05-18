@@ -1,0 +1,455 @@
+{
+  "schema": "myfit.nutrition/v1",
+  "source": "ПЛАН НАБОРА МЫШЕЧНОЙ МАССЫ v9",
+
+  "userProfile": {
+    "height": 185,
+    "weight": 71,
+    "goal": "набор массы",
+    "goalDetail": "+0.5–1 кг мышц/мес"
+  },
+
+  "dailyTargets": {
+    "kcal": 3200,
+    "protein": { "min": 165, "max": 175 },
+    "carbs": 380,
+    "fats": 110,
+    "water_ml": 3500,
+    "comment": "Из еды ~2600 ккал + спортпит ~600 ккал. В дни отдыха ~2950 ккал."
+  },
+
+  "mealSlots": [
+    { "id": "breakfast", "name": "Завтрак",      "time": "09:30", "targetKcal": 670 },
+    { "id": "gainer_1",  "name": "Гейнер №1",    "time": "11:00", "targetKcal": 260 },
+    { "id": "lunch",     "name": "Обед",         "time": "13:30", "targetKcal": 620 },
+    { "id": "snack",     "name": "Перекус",      "time": "15:30", "targetKcal": 490 },
+    { "id": "gainer_2",  "name": "Гейнер №2",    "time": "18:30", "targetKcal": 260, "trainingDayOnly": true },
+    { "id": "dinner",    "name": "Ужин",         "time": "22:00", "targetKcal": 700 }
+  ],
+
+  "recipes": [
+    {
+      "id": "br_syrniki",
+      "name": "Сырники + омлет (Вариант А)",
+      "tags": ["завтрак"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "cottage_cheese_5", "grams": 200 },
+        { "productId": "egg_whole",        "grams": 55 },
+        { "productId": "flour_wheat",      "grams": 30 },
+        { "productId": "egg_whole",        "grams": 110, "note": "омлет — 2 шт" },
+        { "productId": "milk_2_5",         "grams": 50,  "note": "в омлет" },
+        { "productId": "banana",           "grams": 90,  "alt": "100 г ягод" }
+      ],
+      "steps": [
+        { "text": "Творог размять, добавить яйцо и муку, замесить" },
+        { "text": "Сформовать сырники, обжарить на сухой сковороде 3–4 мин с каждой стороны", "timerSec": 480 },
+        { "text": "Взбить 2 яйца с молоком, жарить как омлет 3 мин", "timerSec": 180 },
+        { "text": "Подать с бананом или ягодами" }
+      ]
+    },
+    {
+      "id": "br_toasts",
+      "name": "Тосты с яйцами и сыром (Вариант Б)",
+      "tags": ["завтрак"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "bread_wholegrain", "grams": 100 },
+        { "productId": "egg_whole",        "grams": 165, "note": "омлет — 3 шт" },
+        { "productId": "cheese_hard",      "grams": 30 },
+        { "productId": "cucumber",         "grams": 50 },
+        { "productId": "tomato",           "grams": 50 }
+      ],
+      "steps": [
+        { "text": "Подсушить 3 куска цельнозернового хлеба", "timerSec": 180 },
+        { "text": "Взбить 3 яйца, жарить омлет 3–4 мин", "timerSec": 240 },
+        { "text": "Натереть/нарезать сыр, разложить на тосты" },
+        { "text": "Подать с овощами" }
+      ]
+    },
+    {
+      "id": "br_buckwheat",
+      "name": "Гречневая каша на молоке + омлет (Вариант В)",
+      "tags": ["завтрак"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "buckwheat_dry", "grams": 80 },
+        { "productId": "milk_2_5",      "grams": 200 },
+        { "productId": "egg_whole",     "grams": 165, "note": "омлет — 3 шт" },
+        { "productId": "berries_mix",   "grams": 100, "alt": "фрукт 100 г" }
+      ],
+      "steps": [
+        { "text": "Гречка 80 г сухой залить водой 1:1.5, варить 10 мин", "timerSec": 600 },
+        { "text": "Добавить 200 мл молока, томить ещё 5 мин до густоты", "timerSec": 300 },
+        { "text": "Параллельно — взбить 3 яйца, жарить омлет 3 мин", "timerSec": 180 },
+        { "text": "Подать с ягодами" }
+      ]
+    },
+    {
+      "id": "br_rice",
+      "name": "Рисовая каша на молоке + омлет (Вариант Г)",
+      "tags": ["завтрак"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "rice_dry",  "grams": 80 },
+        { "productId": "milk_2_5",  "grams": 200 },
+        { "productId": "egg_whole", "grams": 165, "note": "омлет — 3 шт" },
+        { "productId": "banana",    "grams": 90 }
+      ],
+      "steps": [
+        { "text": "Рис промыть, залить водой 1:2, варить 12 мин", "timerSec": 720 },
+        { "text": "Добавить 200 мл молока, томить 5 мин", "timerSec": 300 },
+        { "text": "Параллельно — омлет из 3 яиц, 3 мин", "timerSec": 180 },
+        { "text": "Подать с бананом" }
+      ]
+    },
+
+    {
+      "id": "snack_default",
+      "name": "Перекус: творог + орехи + ягоды",
+      "tags": ["перекус"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "cottage_cheese_5", "grams": 200 },
+        { "productId": "walnuts",          "grams": 30, "alt": "30 г миндаля" },
+        { "productId": "berries_mix",      "grams": 100, "alt": "100 г йогурта" }
+      ],
+      "steps": [
+        { "text": "Смешать творог, ягоды и орехи в миске" }
+      ]
+    },
+
+    {
+      "id": "gainer_serving",
+      "name": "Гейнер (1 порция)",
+      "tags": ["спортпит"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "gainer_bombbar", "grams": 40 },
+        { "productId": "milk_2_5",       "grams": 170 }
+      ],
+      "steps": [
+        { "text": "Размешать порошок в 170 мл молока 2.5% в шейкере" }
+      ]
+    },
+    {
+      "id": "protein_post_workout",
+      "name": "Протеин после тренировки",
+      "tags": ["спортпит"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "protein_whey", "grams": 30 },
+        { "productId": "milk_2_5",     "grams": 200, "alt": "вода 250 мл" }
+      ],
+      "steps": [{ "text": "Размешать 30 г протеина в шейкере" }]
+    },
+
+    {
+      "id": "lunch_chicken_buckwheat",
+      "name": "Курица + гречка + салат",
+      "tags": ["обед", "блок-А"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "chicken_breast_boiled", "grams": 200 },
+        { "productId": "buckwheat_boiled",      "grams": 300, "from": { "productId": "buckwheat_dry", "grams": 120 } },
+        { "productId": "olive_oil",             "grams": 5 },
+        { "productId": "cucumber",              "grams": 100 },
+        { "productId": "tomato",                "grams": 100 },
+        { "productId": "spinach_lettuce",       "grams": 50 }
+      ]
+    },
+    {
+      "id": "dinner_chicken_rice",
+      "name": "Курица + рис + брокколи/фасоль",
+      "tags": ["ужин", "блок-А"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "chicken_breast_boiled",     "grams": 200 },
+        { "productId": "rice_boiled",               "grams": 280, "from": { "productId": "rice_dry", "grams": 100 } },
+        { "productId": "broccoli_green_bean_mix",   "grams": 200 },
+        { "productId": "olive_oil",                 "grams": 5 }
+      ]
+    },
+    {
+      "id": "lunch_beef_potato",
+      "name": "Говядина тушёная + картофель + зелень",
+      "tags": ["обед", "блок-Б"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "beef_stewed",      "grams": 200, "from": { "productId": "beef_raw", "grams": 270 } },
+        { "productId": "potato_boiled",    "grams": 250, "from": { "productId": "potato_raw", "grams": 270 } },
+        { "productId": "greens_dill_parsley", "grams": 30 }
+      ]
+    },
+    {
+      "id": "dinner_turkey_buckwheat",
+      "name": "Индейка + гречка + овощи",
+      "tags": ["ужин", "блок-Б"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "turkey_breast_boiled",     "grams": 200, "from": { "productId": "turkey_breast_raw", "grams": 270 } },
+        { "productId": "buckwheat_boiled",         "grams": 300, "from": { "productId": "buckwheat_dry", "grams": 120 } },
+        { "productId": "broccoli_green_bean_mix",  "grams": 200 },
+        { "productId": "olive_oil",                "grams": 5 }
+      ]
+    },
+    {
+      "id": "lunch_salmon_rice",
+      "name": "Лосось запечённый + рис + салат",
+      "tags": ["обед", "блок-В"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "salmon_baked",   "grams": 180, "from": { "productId": "salmon_raw", "grams": 220 } },
+        { "productId": "rice_boiled",    "grams": 280, "from": { "productId": "rice_dry", "grams": 100 } },
+        { "productId": "cucumber",       "grams": 100 },
+        { "productId": "tomato",         "grams": 100 },
+        { "productId": "lemon",          "grams": 20 }
+      ]
+    },
+    {
+      "id": "dinner_chicken_pasta",
+      "name": "Курица + макароны с томатным соусом и сыром",
+      "tags": ["ужин", "блок-В"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "chicken_breast_boiled", "grams": 200 },
+        { "productId": "pasta_boiled",          "grams": 200, "from": { "productId": "pasta_durum_dry", "grams": 80 } },
+        { "productId": "tomato_sauce",          "grams": 100 },
+        { "productId": "cheese_hard",           "grams": 30 }
+      ]
+    },
+    {
+      "id": "lunch_tuna_buckwheat",
+      "name": "Тунец + гречка + 2 яйца + огурец",
+      "tags": ["обед", "блок-Г"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "tuna_canned",      "grams": 200 },
+        { "productId": "buckwheat_boiled", "grams": 300, "from": { "productId": "buckwheat_dry", "grams": 120 } },
+        { "productId": "egg_boiled",       "grams": 100, "note": "2 шт" },
+        { "productId": "cucumber",         "grams": 100 }
+      ]
+    },
+    {
+      "id": "dinner_beef_rice_pepper",
+      "name": "Говядина + рис + перец",
+      "tags": ["ужин", "блок-Г"],
+      "servings": 1,
+      "ingredients": [
+        { "productId": "beef_stewed",  "grams": 200, "from": { "productId": "beef_raw", "grams": 270 } },
+        { "productId": "rice_boiled",  "grams": 280, "from": { "productId": "rice_dry", "grams": 100 } },
+        { "productId": "bell_pepper",  "grams": 150 },
+        { "productId": "olive_oil",    "grams": 5 }
+      ]
+    }
+  ],
+
+  "menuBlocks": [
+    {
+      "id": "block_A",
+      "name": "Блок А",
+      "days": 3,
+      "lunchRecipeId": "lunch_chicken_buckwheat",
+      "dinnerRecipeId": "dinner_chicken_rice",
+      "prep": {
+        "shoppingRaw": [
+          { "productId": "chicken_breast_raw", "grams": 1600 },
+          { "productId": "buckwheat_dry",      "grams": 360 },
+          { "productId": "rice_dry",           "grams": 200, "note": "только на 2 дня — рис на 3-й готовить свежим" },
+          { "productId": "broccoli_green_bean_mix", "grams": 600 },
+          { "productId": "cucumber",           "grams": 300 },
+          { "productId": "tomato",             "grams": 300 },
+          { "productId": "spinach_lettuce",    "grams": 150 }
+        ],
+        "cookSteps": [
+          { "text": "Курицу 1600 г варить в подсолённой воде 25–30 мин. Остудить, нарезать.", "timerSec": 1800 },
+          { "text": "Гречку 360 г — залить водой 1:2, варить 15–20 мин.", "timerSec": 1200 },
+          { "text": "Рис 200 г — промыть, залить водой 1:1.5, варить 15 мин. Остудить БЫСТРО.", "timerSec": 900, "warning": "Готовый рис не оставлять при комнатной t°" },
+          { "text": "Брокколи + фасоль 600 г — тушить 10 мин с минимумом масла.", "timerSec": 600 }
+        ],
+        "packing": [
+          { "container": "Обед 1", "items": [{ "name": "Курица варёная", "grams": 200 }, { "name": "Гречка", "grams": 300 }] },
+          { "container": "Обед 2", "items": [{ "name": "Курица варёная", "grams": 200 }, { "name": "Гречка", "grams": 300 }] },
+          { "container": "Обед 3", "items": [{ "name": "Курица варёная", "grams": 200 }, { "name": "Гречка", "grams": 300 }] },
+          { "container": "Ужин 1", "items": [{ "name": "Курица варёная", "grams": 200 }, { "name": "Рис", "grams": 280 }, { "name": "Овощи", "grams": 200 }] },
+          { "container": "Ужин 2", "items": [{ "name": "Курица варёная", "grams": 200 }, { "name": "Рис", "grams": 280 }, { "name": "Овощи", "grams": 200 }] }
+        ],
+        "notes": [
+          "Салат (огурцы, помидоры, шпинат) и оливковое масло добавлять перед едой, не в контейнер.",
+          "Рис на день 3 — приготовить свежий вечером дня 2 (100 г сухого)."
+        ]
+      }
+    },
+    {
+      "id": "block_B",
+      "name": "Блок Б",
+      "days": 3,
+      "lunchRecipeId": "lunch_beef_potato",
+      "dinnerRecipeId": "dinner_turkey_buckwheat",
+      "prep": {
+        "shoppingRaw": [
+          { "productId": "beef_raw",                "grams": 800 },
+          { "productId": "turkey_breast_raw",       "grams": 800 },
+          { "productId": "potato_raw",              "grams": 750 },
+          { "productId": "buckwheat_dry",           "grams": 360 },
+          { "productId": "broccoli_green_bean_mix", "grams": 600 },
+          { "productId": "greens_dill_parsley",     "grams": 100 },
+          { "productId": "onion",                   "grams": 150 }
+        ],
+        "cookSteps": [
+          { "text": "Говядину 800 г тушить с луком и специями 40–50 мин до мягкости.", "timerSec": 2700 },
+          { "text": "Индейку 800 г варить в подсолённой воде 30 мин. Нарезать.", "timerSec": 1800 },
+          { "text": "Картофель 750 г варить целиком в мундире 25 мин. Очистить, нарезать.", "timerSec": 1500 },
+          { "text": "Гречку 360 г варить 15–20 мин.", "timerSec": 1200 },
+          { "text": "Овощи 600 г тушить 10 мин.", "timerSec": 600 }
+        ],
+        "packing": [
+          { "container": "Обед 1–3 (×3)", "items": [{ "name": "Говядина тушёная", "grams": 200 }, { "name": "Картофель", "grams": 250 }] },
+          { "container": "Ужин 1–3 (×3)", "items": [{ "name": "Индейка варёная", "grams": 200 }, { "name": "Гречка", "grams": 300 }, { "name": "Овощи", "grams": 200 }] }
+        ],
+        "notes": ["Зелень добавлять свежей перед едой."]
+      }
+    },
+    {
+      "id": "block_V",
+      "name": "Блок В",
+      "days": 3,
+      "lunchRecipeId": "lunch_salmon_rice",
+      "dinnerRecipeId": "dinner_chicken_pasta",
+      "prep": {
+        "shoppingRaw": [
+          { "productId": "salmon_raw",        "grams": 650 },
+          { "productId": "chicken_breast_raw", "grams": 800 },
+          { "productId": "rice_dry",          "grams": 200, "note": "на 2 дня — на 3-й готовить свежим" },
+          { "productId": "pasta_durum_dry",   "grams": 240 },
+          { "productId": "tomato_sauce",      "grams": 300 },
+          { "productId": "cheese_hard",       "grams": 90 },
+          { "productId": "cucumber",          "grams": 300 },
+          { "productId": "tomato",            "grams": 300 }
+        ],
+        "cookSteps": [
+          { "text": "Лосось запечь в фольге при 180°С 20 мин с лимоном и специями.", "timerSec": 1200 },
+          { "text": "Курицу 800 г варить 25–30 мин.", "timerSec": 1800 },
+          { "text": "Рис 200 г варить, остудить быстро (на 2 дня).", "timerSec": 900 },
+          { "text": "Макароны 240 г варить al dente 8–10 мин, промыть.", "timerSec": 540 }
+        ],
+        "packing": [
+          { "container": "Обед 1–3 (×3)", "items": [{ "name": "Лосось", "grams": 180 }, { "name": "Рис", "grams": 280 }] },
+          { "container": "Ужин 1–3 (×3)", "items": [{ "name": "Курица", "grams": 200 }, { "name": "Макароны", "grams": 200 }, { "name": "Соус", "grams": 100 }, { "name": "Сыр", "grams": 30 }] }
+        ],
+        "notes": ["Рис на день 3 — приготовить свежий."]
+      }
+    },
+    {
+      "id": "block_G",
+      "name": "Блок Г",
+      "days": 3,
+      "lunchRecipeId": "lunch_tuna_buckwheat",
+      "dinnerRecipeId": "dinner_beef_rice_pepper",
+      "prep": {
+        "shoppingRaw": [
+          { "productId": "tuna_canned",     "grams": 600, "note": "3 банки × 200 г" },
+          { "productId": "beef_raw",        "grams": 800 },
+          { "productId": "buckwheat_dry",   "grams": 360 },
+          { "productId": "rice_dry",        "grams": 200, "note": "на 2 дня" },
+          { "productId": "egg_whole",       "grams": 330, "note": "6 шт" },
+          { "productId": "bell_pepper",     "grams": 450, "note": "3 шт" },
+          { "productId": "cucumber",        "grams": 300 }
+        ],
+        "cookSteps": [
+          { "text": "Говядину 800 г тушить 40–50 мин.", "timerSec": 2700 },
+          { "text": "Гречку 360 г варить 15–20 мин.", "timerSec": 1200 },
+          { "text": "Рис 200 г варить, остудить быстро (на 2 дня).", "timerSec": 900 },
+          { "text": "Яйца 6 шт варить вкрутую 10 мин.", "timerSec": 600 },
+          { "text": "Перец нарезать, тушить 5 мин.", "timerSec": 300 }
+        ],
+        "packing": [
+          { "container": "Обед 1–3 (×3)", "items": [{ "name": "Тунец", "grams": 200 }, { "name": "Гречка", "grams": 300 }, { "name": "Яйцо вар.", "grams": 100, "note": "2 шт" }] },
+          { "container": "Ужин 1–3 (×3)", "items": [{ "name": "Говядина", "grams": 200 }, { "name": "Рис", "grams": 280 }, { "name": "Перец", "grams": 150 }] }
+        ],
+        "notes": ["Рис на день 3 — приготовить свежий."]
+      }
+    }
+  ],
+
+  "monthlyMenuRotation": [
+    { "days": "1–3",   "blockId": "block_A" },
+    { "days": "4–6",   "blockId": "block_B" },
+    { "days": "7–9",   "blockId": "block_V" },
+    { "days": "10–12", "blockId": "block_G" }
+  ],
+
+  "breakfastRotation": [
+    { "dayMod4": 0, "recipeId": "br_syrniki" },
+    { "dayMod4": 1, "recipeId": "br_toasts" },
+    { "dayMod4": 2, "recipeId": "br_buckwheat" },
+    { "dayMod4": 3, "recipeId": "br_rice" }
+  ],
+
+  "supplements": [
+    {
+      "id": "creatine",
+      "name": "Креатин моногидрат",
+      "dose": "5 г",
+      "timing": [{ "time": "08:30", "note": "утром с водой" }],
+      "purpose": "Сила, объём мышц",
+      "kcal": 0
+    },
+    {
+      "id": "arginine_gls",
+      "name": "Аргинин GLS",
+      "dose": "400 мг",
+      "timing": [
+        { "time": "08:30", "note": "утром" },
+        { "time": "13:30", "note": "обед" },
+        { "time": "18:00", "note": "до тренировки", "trainingDayOnly": true }
+      ],
+      "purpose": "Кровоток, пампинг",
+      "kcal": 0
+    },
+    {
+      "id": "vitamin_d3",
+      "name": "Витамин D3",
+      "dose": "2000–4000 МЕ",
+      "timing": [{ "time": "09:30", "note": "с жирной едой" }],
+      "purpose": "Тестостерон, иммунитет"
+    },
+    {
+      "id": "zma",
+      "name": "ZMA (Zn+Mg+B6)",
+      "dose": "1 порция",
+      "timing": [{ "time": "23:00", "note": "перед сном, не с молочкой!" }],
+      "purpose": "Сон, кортизол, тестостерон"
+    },
+    {
+      "id": "omega3",
+      "name": "Омега-3 (EPA+DHA)",
+      "dose": "2–3 г",
+      "timing": [{ "time": "13:30", "note": "с едой" }],
+      "purpose": "Снижает кортизол"
+    },
+    {
+      "id": "l_theanine",
+      "name": "Л-теанин",
+      "dose": "100–200 мг",
+      "timing": [{ "time": "09:30", "note": "утром" }],
+      "purpose": "Снижает кортизол"
+    }
+  ],
+
+  "restDayAdjustment": {
+    "kcalTarget": 2950,
+    "rules": [
+      "Гейнер — только 1 приём (40 г + 170 мл молока, ~260 ккал)",
+      "Протеиновый шейк убрать — заменить полноценным ужином",
+      "Если вес не растёт 2 недели — добавить 50 г орехов или 100 г творога к перекусу (+250–300 ккал)"
+    ]
+  },
+
+  "waterRules": [
+    "Стакан воды сразу после подъёма",
+    "Стакан воды с каждым приёмом креатина",
+    "Во время тренировки — 500–700 мл",
+    "Кофе и чай не считаются"
+  ]
+}

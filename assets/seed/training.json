@@ -1,0 +1,178 @@
+{
+  "schema": "myfit.training/v1",
+  "source": "ПЛАН НАБОРА МЫШЕЧНОЙ МАССЫ v9",
+  "exerciseImageBaseUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/",
+  "comment": "Поле exerciseDbId — slug из free-exercise-db. Картинки: <baseUrl><id>/0.jpg и /1.jpg.",
+
+  "exercises": [
+    { "id": "bench_press",           "ru": "Жим штанги лёжа горизонтально",   "exerciseDbId": "Barbell_Bench_Press_-_Medium_Grip",                       "muscles": ["грудь (середина)"],         "youtube": "bench press barbell" },
+    { "id": "incline_db_press",      "ru": "Жим гантелей на наклонной",       "exerciseDbId": "Incline_Dumbbell_Press",                                  "muscles": ["грудь (верх)"],             "youtube": "incline dumbbell press" },
+    { "id": "db_flyes",              "ru": "Разводка гантелей лёжа",          "exerciseDbId": "Dumbbell_Flyes",                                          "muscles": ["грудь (растяжка)"],         "youtube": "dumbbell fly chest" },
+    { "id": "dips_chest",            "ru": "Отжимания на брусьях",            "exerciseDbId": "Dips_-_Chest_Version",                                    "muscles": ["грудь, трицепс"],           "youtube": "chest dips parallel bars" },
+    { "id": "lying_tricep_ext",      "ru": "Французский жим лёжа",            "exerciseDbId": "Lying_Triceps_Press",                                     "muscles": ["трицепс (длинная)"],        "youtube": "lying tricep extension EZ bar" },
+    { "id": "standing_tricep_ext",   "ru": "Французский жим стоя",            "exerciseDbId": "Standing_Dumbbell_Triceps_Extension",                     "muscles": ["трицепс"],                  "youtube": "standing tricep extension dumbbell" },
+    { "id": "tricep_pushdown",       "ru": "Разгибания на блоке вниз",        "exerciseDbId": "Triceps_Pushdown",                                        "muscles": ["трицепс"],                  "youtube": "tricep pushdown cable" },
+    { "id": "overhead_tricep_rope",  "ru": "Разгибания над головой (канат)",  "exerciseDbId": "Cable_Rope_Overhead_Triceps_Extension",                   "muscles": ["трицепс (длинная)"],        "youtube": "overhead tricep extension rope cable" },
+    { "id": "hanging_leg_raise",     "ru": "Подъёмы ног в висе",              "exerciseDbId": "Hanging_Leg_Raise",                                       "muscles": ["пресс (низ)"],              "youtube": "hanging leg raises abs" },
+    { "id": "cable_crunch",          "ru": "Скручивания на блоке",            "exerciseDbId": "Cable_Crunch",                                            "muscles": ["пресс"],                    "youtube": "cable crunch abs" },
+
+    { "id": "deadlift",              "ru": "Становая тяга",                   "exerciseDbId": "Barbell_Deadlift",                                        "muscles": ["спина, ноги, ягодицы"],     "youtube": "conventional deadlift" },
+    { "id": "bent_over_row",         "ru": "Тяга штанги в наклоне",           "exerciseDbId": "Bent_Over_Barbell_Row",                                   "muscles": ["середина спины"],           "youtube": "bent over barbell row" },
+    { "id": "pullups",               "ru": "Подтягивания широким хватом",     "exerciseDbId": "Pullups",                                                 "muscles": ["широчайшие (ширина)"],      "youtube": "wide grip pull ups" },
+    { "id": "seated_cable_row",      "ru": "Тяга блока к поясу",              "exerciseDbId": "Seated_Cable_Rows",                                       "muscles": ["середина спины"],           "youtube": "seated cable row" },
+    { "id": "lat_pulldown",          "ru": "Тяга верхнего блока к груди",     "exerciseDbId": "Wide-Grip_Lat_Pulldown",                                  "muscles": ["широчайшие"],               "youtube": "lat pulldown wide grip" },
+    { "id": "chinups",               "ru": "Подтягивания обратным хватом",    "exerciseDbId": "Chin-Up",                                                 "muscles": ["широчайшие, бицепс"],       "youtube": "chin ups underhand" },
+    { "id": "one_arm_db_row",        "ru": "Тяга гантели одной рукой",        "exerciseDbId": "One-Arm_Dumbbell_Row",                                    "muscles": ["середина спины, ромб."],    "youtube": "single arm dumbbell row" },
+    { "id": "romanian_deadlift",     "ru": "Румынская тяга",                  "exerciseDbId": "Romanian_Deadlift",                                       "muscles": ["бицепс бедра, ягодицы"],    "youtube": "romanian deadlift" },
+    { "id": "barbell_curl",          "ru": "Сгибания со штангой",             "exerciseDbId": "Barbell_Curl",                                            "muscles": ["бицепс"],                   "youtube": "barbell bicep curl" },
+    { "id": "hammer_curl",           "ru": "Молотки с гантелями",             "exerciseDbId": "Hammer_Curls",                                            "muscles": ["бицепс, предплечье"],       "youtube": "hammer curl dumbbell" },
+    { "id": "preacher_curl",         "ru": "Сгибания на скамье Скотта",       "exerciseDbId": "Preacher_Curl",                                           "muscles": ["бицепс"],                   "youtube": "preacher curl barbell" },
+    { "id": "crunches",              "ru": "Скручивания на полу",             "exerciseDbId": "Crunches",                                                "muscles": ["пресс (верх)"],             "youtube": "crunches abs" },
+    { "id": "jackknife",             "ru": "Складка (книга)",                 "exerciseDbId": "Jackknife_Sit-Up",                                        "muscles": ["пресс"],                    "youtube": "jackknife sit up" },
+
+    { "id": "barbell_squat",         "ru": "Приседания со штангой",           "exerciseDbId": "Barbell_Squat",                                           "muscles": ["квадрицепс, ягодицы"],      "youtube": "barbell back squat" },
+    { "id": "leg_press",             "ru": "Жим ногами в тренажёре",          "exerciseDbId": "Leg_Press",                                               "muscles": ["квадрицепс, ягодицы"],      "youtube": "leg press machine" },
+    { "id": "leg_extensions",        "ru": "Разгибания ног в тренажёре",      "exerciseDbId": "Leg_Extensions",                                          "muscles": ["квадрицепс"],               "youtube": "leg extension machine" },
+    { "id": "db_lunges",             "ru": "Выпады с гантелями",              "exerciseDbId": "Dumbbell_Lunges",                                         "muscles": ["ноги"],                     "youtube": "dumbbell lunges" },
+    { "id": "lying_leg_curl",        "ru": "Сгибания ног лёжа",               "exerciseDbId": "Lying_Leg_Curls",                                         "muscles": ["бицепс бедра"],             "youtube": "lying leg curl machine" },
+    { "id": "calf_raise_standing",   "ru": "Подъёмы на носки стоя",           "exerciseDbId": "Standing_Calf_Raises",                                    "muscles": ["икры (икроножная)"],        "youtube": "standing calf raises" },
+    { "id": "calf_raise_seated",     "ru": "Подъёмы на носки сидя",           "exerciseDbId": "Seated_Calf_Raise",                                       "muscles": ["икры (камбал.)"],           "youtube": "seated calf raise" },
+    { "id": "plank",                 "ru": "Планка",                          "exerciseDbId": "Plank",                                                   "muscles": ["кор"],                      "youtube": "plank core" },
+    { "id": "ab_rollout",            "ru": "Роллаут на колесе",               "exerciseDbId": "Barbell_Ab_Rollout_-_On_Knees",                           "muscles": ["пресс, кор"],               "youtube": "ab wheel rollout" },
+
+    { "id": "military_press",        "ru": "Армейский жим стоя со штангой",   "exerciseDbId": "Standing_Military_Press",                                 "muscles": ["плечи (перед, средн.)"],    "youtube": "overhead press barbell" },
+    { "id": "seated_db_press",       "ru": "Жим гантелей сидя",               "exerciseDbId": "Seated_Dumbbell_Press",                                   "muscles": ["плечи"],                    "youtube": "seated dumbbell shoulder press" },
+    { "id": "lateral_raise",         "ru": "Разводка гантелей в стороны",     "exerciseDbId": "Side_Lateral_Raise",                                      "muscles": ["плечи (средний)"],          "youtube": "lateral raises dumbbell" },
+    { "id": "rear_delt_raise",       "ru": "Разводка в наклоне (задний пучок)","exerciseDbId": "Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench",  "muscles": ["плечи (задний)"],           "youtube": "rear delt fly bent over" },
+    { "id": "front_db_raise",        "ru": "Подъём гантелей перед собой",     "exerciseDbId": "Front_Dumbbell_Raise",                                    "muscles": ["плечи (передний)"],         "youtube": "front raise dumbbell" },
+    { "id": "ez_curl",               "ru": "Сгибания с EZ-грифом",            "exerciseDbId": "Close-Grip_EZ_Bar_Curl",                                  "muscles": ["бицепс"],                   "youtube": "EZ bar curl" },
+    { "id": "close_grip_bench",      "ru": "Жим узким хватом",                "exerciseDbId": "Close-Grip_Barbell_Bench_Press",                          "muscles": ["трицепс"],                  "youtube": "close grip bench press" }
+,
+    { "id": "close_grip_pushup",     "ru": "Отжимания узким хватом",          "exerciseDbId": "Push-Ups_-_Close_Triceps_Position",                       "muscles": ["трицепс"],                  "youtube": "close grip push ups" }
+  ],
+
+  "workoutDays": [
+    {
+      "dayNum": 1,
+      "name": "Грудь + Трицепс",
+      "estimatedMin": 57,
+      "blocks": [
+        { "role": "ОСНОВНОЕ", "versionA": "bench_press",         "versionB": "incline_db_press",      "sets": 4, "reps": "6–8",   "restSec": 180 },
+        { "role": "Грудь 2",  "versionA": "incline_db_press",    "versionB": "bench_press",           "sets": 3, "reps": "10",    "restSec": 120 },
+        { "role": "Грудь 3",  "versionA": "db_flyes",            "versionB": "dips_chest",            "sets": 3, "reps": "12",    "restSec": 90 },
+        { "role": "Трицепс 1","versionA": "lying_tricep_ext",    "versionB": "standing_tricep_ext",   "sets": 3, "reps": "12",    "restSec": 90 },
+        { "role": "Трицепс 2","versionA": "tricep_pushdown",     "versionB": "overhead_tricep_rope",  "sets": 3, "reps": "15",    "restSec": 60 },
+        { "role": "Пресс",    "versionA": "hanging_leg_raise",   "versionB": "cable_crunch",          "sets": 3, "reps": "15–20", "restSec": 60 }
+      ]
+    },
+    {
+      "dayNum": 2,
+      "name": "Спина + Бицепс",
+      "estimatedMin": 74,
+      "blocks": [
+        { "role": "ОСНОВНОЕ", "versionA": "deadlift",            "versionB": "bent_over_row",         "sets": 4, "reps": "5–6",   "restSec": 180 },
+        { "role": "Спина 2",  "versionA": "pullups",             "versionB": "seated_cable_row",      "sets": 4, "reps": "max / 12", "restSec": 150 },
+        { "role": "Спина 3",  "versionA": "lat_pulldown",        "versionB": "chinups",               "sets": 3, "reps": "12",    "restSec": 120 },
+        { "role": "Спина 4",  "versionA": "one_arm_db_row",      "versionB": "romanian_deadlift",     "sets": 3, "reps": "10",    "restSec": 90 },
+        { "role": "Бицепс 1", "versionA": "barbell_curl",        "versionB": "hammer_curl",           "sets": 3, "reps": "10",    "restSec": 90 },
+        { "role": "Бицепс 2", "versionA": "hammer_curl",         "versionB": "preacher_curl",         "sets": 3, "reps": "12",    "restSec": 60 },
+        { "role": "Пресс",    "versionA": "crunches",            "versionB": "jackknife",             "sets": 3, "reps": "15–20", "restSec": 60 }
+      ]
+    },
+    {
+      "dayNum": 3,
+      "name": "Ноги",
+      "estimatedMin": 64,
+      "blocks": [
+        { "role": "ОСНОВНОЕ", "versionA": "barbell_squat",       "versionB": "romanian_deadlift",     "sets": 4, "reps": "6–8",   "restSec": 180 },
+        { "role": "Ноги 2",   "versionA": "leg_press",           "versionB": "barbell_squat",         "sets": 3, "reps": "12",    "restSec": 120 },
+        { "role": "Ноги 3",   "versionA": "leg_extensions",      "versionB": "db_lunges",             "sets": 3, "reps": "15",    "restSec": 90 },
+        { "role": "Ноги 4",   "versionA": "lying_leg_curl",      "versionB": "leg_press",             "sets": 3, "reps": "15",    "restSec": 90 },
+        { "role": "Икры",     "versionA": "calf_raise_standing", "versionB": "calf_raise_seated",     "sets": 4, "reps": "15–20", "restSec": 60 },
+        { "role": "Пресс",    "versionA": "plank",               "versionB": "ab_rollout",            "sets": 3, "reps": "60 сек / 10–15", "restSec": 60 }
+      ]
+    },
+    {
+      "dayNum": 4,
+      "name": "Плечи + Руки",
+      "estimatedMin": 50,
+      "blocks": [
+        { "role": "ОСНОВНОЕ", "versionA": "military_press",      "versionB": "seated_db_press",       "sets": 4, "reps": "8–10",  "restSec": 150 },
+        { "role": "Плечи 2",  "versionA": "lateral_raise",       "versionB": "rear_delt_raise",       "sets": 3, "reps": "15",    "restSec": 60 },
+        { "role": "Плечи 3",  "versionA": "front_db_raise",      "versionB": "lateral_raise",         "sets": 3, "reps": "12",    "restSec": 60 },
+        { "role": "Бицепс",   "versionA": "ez_curl",             "versionB": "hammer_curl",           "sets": 3, "reps": "10–12", "restSec": 90 },
+        { "role": "Трицепс",  "versionA": "close_grip_bench",    "versionB": "close_grip_pushup",     "sets": 3, "reps": "10–12", "restSec": 90 },
+        { "role": "Пресс",    "versionA": "hanging_leg_raise",   "versionB": "cable_crunch",          "sets": 3, "reps": "15–20", "restSec": 60 }
+      ]
+    }
+  ],
+
+  "warmups": [
+    {
+      "dayNum": 1,
+      "totalMin": "7–8",
+      "steps": [
+        { "name": "Лёгкое кардио (скакалка / дорожка)", "durationSec": 180, "purpose": "Разогрев тела, пульс 120–130" },
+        { "name": "Вращения руками вперёд и назад",     "durationSec": 60,  "purpose": "Плечевой сустав" },
+        { "name": "Растяжка груди — руки в стороны",    "durationSec": 60,  "purpose": "Раскрытие грудных" },
+        { "name": "Жим лёжа разминочный 50% × 15",      "durationSec": 60,  "purpose": "Активация" },
+        { "name": "Жим лёжа подводящий 70% × 8",        "durationSec": 60,  "purpose": "Подготовка к рабочему" }
+      ]
+    },
+    {
+      "dayNum": 2,
+      "totalMin": "10",
+      "steps": [
+        { "name": "Кардио (дорожка / велосипед)",       "durationSec": 180, "purpose": "Разогрев тела" },
+        { "name": "Cat-Cow на четвереньках",            "durationSec": 60,  "purpose": "Мобильность позвоночника" },
+        { "name": "Наклоны вперёд — паттерн становой",  "durationSec": 60,  "purpose": "Поясница, паттерн" },
+        { "name": "Становая 40% × 10",                  "durationSec": 60,  "purpose": "Активация спины и ног" },
+        { "name": "Становая 65% × 5",                   "durationSec": 90,  "purpose": "Подводящий" }
+      ]
+    },
+    {
+      "dayNum": 3,
+      "totalMin": "10",
+      "steps": [
+        { "name": "Велотренажёр / дорожка",             "durationSec": 240, "purpose": "Разогрев суставов ног" },
+        { "name": "Махи ногами вперёд-назад и в сторону","durationSec": 60, "purpose": "Тазобедренный сустав" },
+        { "name": "Goblet squat hold",                  "durationSec": 60,  "purpose": "Мобильность колен и таза" },
+        { "name": "Круговые движения бёдрами",          "durationSec": 30,  "purpose": "Раскрытие таза" },
+        { "name": "Присед 50% × 12",                    "durationSec": 60,  "purpose": "Активация квадрицепса" },
+        { "name": "Присед 70% × 6",                     "durationSec": 60,  "purpose": "Подводящий" }
+      ]
+    },
+    {
+      "dayNum": 4,
+      "totalMin": "7",
+      "steps": [
+        { "name": "Кардио (скакалка / ходьба)",         "durationSec": 120, "purpose": "Разогрев тела" },
+        { "name": "Вращения плечами вперёд и назад",    "durationSec": 60,  "purpose": "Плечевой сустав" },
+        { "name": "Резинка / полотенце за спиной",      "durationSec": 60,  "purpose": "Ротаторная манжета" },
+        { "name": "Арм. жим 50% × 12",                  "durationSec": 60,  "purpose": "Активация плеч" },
+        { "name": "Арм. жим 70% × 8",                   "durationSec": 60,  "purpose": "Подводящий" }
+      ]
+    }
+  ],
+
+  "monthlySchedule": {
+    "comment": "Версии А/Б чередуются по неделям. Среда, суббота, воскресенье — отдых.",
+    "weeks": [
+      { "week": 1, "pattern": ["1A", "2A", "rest", "3A", "4A", "rest", "rest"] },
+      { "week": 2, "pattern": ["1B", "2B", "rest", "3B", "4B", "rest", "rest"] },
+      { "week": 3, "pattern": ["1A", "2A", "rest", "3A", "4A", "rest", "rest"] },
+      { "week": 4, "pattern": ["1B", "2B", "rest", "3B", "4B", "rest", "rest"] }
+    ]
+  },
+
+  "progressTargets": [
+    { "exerciseId": "bench_press",     "current": "60–80 кг",  "in3Months": "+10–20 кг", "in6Months": "+20–35 кг" },
+    { "exerciseId": "barbell_squat",   "current": "70–90 кг",  "in3Months": "+15–25 кг", "in6Months": "+25–40 кг" },
+    { "exerciseId": "deadlift",        "current": "80–100 кг", "in3Months": "+15–25 кг", "in6Months": "+30–50 кг" },
+    { "exerciseId": "military_press",  "current": "40–50 кг",  "in3Months": "+8–15 кг",  "in6Months": "+15–25 кг" }
+  ],
+
+  "progressionRule": "Добавляй вес 2.5–5 кг только когда все рабочие повторения выполнены чисто.",
+  "warmupRule": "Разминочные подходы основного упражнения не считаются в рабочий объём. Берутся от планируемого рабочего веса.",
+  "overflowRule": "Если тренировка выходит дольше 90 мин — сократи отдых на 30 сек или убери последний подход пресса."
+}

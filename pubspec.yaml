@@ -1,0 +1,67 @@
+name: myfit
+description: "Мой Фитнес — личное приложение по плану набора массы v9."
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State / routing
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.7
+
+  # Local DB. Используем isar_community (форк после заброса оригинального Isar),
+  # т.к. он официально поддерживает web-сборку (оригинальный Isar 3 ломается
+  # на JS из-за 64-битных int литералов в сгенерированных коллекциях).
+  isar_community: ^3.3.2
+  isar_community_flutter_libs: ^3.3.2
+  path_provider: ^2.1.4
+
+  # Sharing & deep-links
+  share_plus: ^10.0.2
+  app_links: ^6.3.2
+  archive: ^3.6.1
+
+  # Notifications & timers
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  vibration: ^2.0.0
+
+  # Health
+  health: ^13.1.4
+
+  # Network image (fallback to remote exercise JPGs if asset missing)
+  cached_network_image: ^3.4.1
+
+  # Charts
+  fl_chart: ^0.69.0
+
+  # Utils
+  intl: ^0.20.0
+  uuid: ^4.5.0
+  json_annotation: ^4.9.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.13
+  isar_community_generator: ^3.3.2
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/seed/
+    - assets/exercises/
